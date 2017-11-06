@@ -1,4 +1,4 @@
-You modify or add a service in two ways : 
+You can modify or add a service in two ways : 
 * by directly messaging @techforevil
 * by creating a new JSON file 
 
