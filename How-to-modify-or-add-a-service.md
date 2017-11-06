@@ -23,4 +23,6 @@ They can contain all manner of fields but ideally they'd have all the following:
 `"github":"github repo link"`  
 
 If the service is intended for civil servants, is a platform/component etc also include
-> "facing":"internal"
+`"facing":"internal"`  
+
+At some point, a smarter or easier way of changing/adding info may happen! 
