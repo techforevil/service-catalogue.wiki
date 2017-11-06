@@ -5,7 +5,8 @@ You modify or add a service in two ways :
 All the files live in this directory: 
 https://github.com/techforevil/service-catalogue/tree/master/lib/projects
 
-They can contain all manner of fields but ideally they'd have all the following: 
+They can contain all manner of fields but ideally they'd have all the following:   
+
 `"id":0,`  
 `"name":"Name of Project",`  
 `"description": "Description of project",`  
@@ -22,7 +23,8 @@ They can contain all manner of fields but ideally they'd have all the following:
 `"liveservice":"link to service.gov.uk or gov.uk start page",`  
 `"github":"github repo link"`  
 
-If the service is intended for civil servants, is a platform/component etc also include
+If the service is intended for civil servants, is a platform/component etc also include  
+
 `"facing":"internal"`  
 
 At some point, a smarter or easier way of changing/adding info may happen! 
